@@ -3752,6 +3752,174 @@
           "p99_ms": 11
         }
       ]
+    },
+    {
+      "meta": {
+        "label": "node-22",
+        "node": "v22.23.5",
+        "date": "2026-12-07T18:54:21.928Z",
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "cores": 4,
+        "platform": "linux-x64"
+      },
+      "entries": [
+        {
+          "scenario": "S1",
+          "name": "Düz metin (13B)",
+          "runs_rps": [
+            31432,
+            31419,
+            31163
+          ],
+          "median_rps": 31419,
+          "p99_ms": 3
+        },
+        {
+          "scenario": "S2",
+          "name": "JSON API (~1KB)",
+          "runs_rps": [
+            29466,
+            29626,
+            29579
+          ],
+          "median_rps": 29579,
+          "p99_ms": 3
+        },
+        {
+          "scenario": "S3",
+          "name": "Çok başlık (12 adet + çerez)",
+          "runs_rps": [
+            27422,
+            27238,
+            27326
+          ],
+          "median_rps": 27326,
+          "p99_ms": 4
+        },
+        {
+          "scenario": "S4",
+          "name": "Büyük gövde (64KB)",
+          "runs_rps": [
+            15026,
+            14996,
+            15095
+          ],
+          "median_rps": 15026,
+          "p99_ms": 7
+        }
+      ]
+    },
+    {
+      "meta": {
+        "label": "node-24",
+        "node": "v24.22.3",
+        "date": "2026-12-07T18:54:23.427Z",
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "cores": 4,
+        "platform": "linux-x64"
+      },
+      "entries": [
+        {
+          "scenario": "S1",
+          "name": "Düz metin (13B)",
+          "runs_rps": [
+            32606,
+            33092,
+            33290
+          ],
+          "median_rps": 33092,
+          "p99_ms": 3
+        },
+        {
+          "scenario": "S2",
+          "name": "JSON API (~1KB)",
+          "runs_rps": [
+            30645,
+            29846,
+            29555
+          ],
+          "median_rps": 29846,
+          "p99_ms": 6
+        },
+        {
+          "scenario": "S3",
+          "name": "Çok başlık (12 adet + çerez)",
+          "runs_rps": [
+            28170,
+            28131,
+            27642
+          ],
+          "median_rps": 28131,
+          "p99_ms": 4
+        },
+        {
+          "scenario": "S4",
+          "name": "Büyük gövde (64KB)",
+          "runs_rps": [
+            14611,
+            14596,
+            14586
+          ],
+          "median_rps": 14596,
+          "p99_ms": 10
+        }
+      ]
+    },
+    {
+      "meta": {
+        "label": "node-26",
+        "node": "v26.13.1",
+        "date": "2026-12-07T18:54:40.753Z",
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "cores": 4,
+        "platform": "linux-x64"
+      },
+      "entries": [
+        {
+          "scenario": "S1",
+          "name": "Düz metin (13B)",
+          "runs_rps": [
+            58751,
+            57674,
+            57604
+          ],
+          "median_rps": 57674,
+          "p99_ms": 2
+        },
+        {
+          "scenario": "S2",
+          "name": "JSON API (~1KB)",
+          "runs_rps": [
+            53977,
+            53753,
+            52915
+          ],
+          "median_rps": 53753,
+          "p99_ms": 2
+        },
+        {
+          "scenario": "S3",
+          "name": "Çok başlık (12 adet + çerez)",
+          "runs_rps": [
+            45744,
+            46550,
+            46640
+          ],
+          "median_rps": 46550,
+          "p99_ms": 2
+        },
+        {
+          "scenario": "S4",
+          "name": "Büyük gövde (64KB)",
+          "runs_rps": [
+            26480,
+            28374,
+            28738
+          ],
+          "median_rps": 28374,
+          "p99_ms": 4
+        }
+      ]
     }
   ]
 }
